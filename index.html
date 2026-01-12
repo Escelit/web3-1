@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Transaction Filter & Sorter</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <h2>Transaction Filter & Sorter</h2>
+
+  <!-- Add Transaction -->
+  <div class="form-group">
+    <input type="number" id="amount" placeholder="Amount" />
+    <select id="type">
+      <option value="Credit">Credit</option>
+      <option value="Debit">Debit</option>
+    </select>
+    <button onclick="addTransaction()">Add</button>
+  </div>
+
+  <!-- Filters -->
+  <div class="filters">
+    <button onclick="setFilter('All')">Show All</button>
+    <button onclick="setFilter('Credit')">Show Credits</button>
+    <button onclick="setFilter('Debit')">Show Debits</button>
+  </div>
+
+  <!-- Transaction List -->
+  <ul id="transactionList"></ul>
+
+  <!-- Net Balance -->
+  <div class="balance">
+    Net Balance: ₦<span id="balance">0</span>
+  </div>
+
+  
+</body>
+<script src="index.js"></script>
+</html>
